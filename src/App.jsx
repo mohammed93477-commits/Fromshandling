@@ -1,4 +1,4 @@
-import { useState } from 'react'
+// import { useState } from 'react'
 // import reactLogo from './assets/react.svg'
 // import viteLogo from './assets/vite.svg'
 // import heroImg from './assets/hero.png'
@@ -10,9 +10,13 @@ import './App.css'
 // import Condition from './Condition'
 // import DarkMode from './DarkMode'
 // import List from './List'
-import Forms from './Forms'
+// import Forms from './Forms'
+// import Effect from './Effect'
+// import Timer from './Timer'
+import Fetch from './Fetch'
 
 function App() {
+  // const[show,setshow]=useState(false)
   //  const products=[{id:1,brand:"vivo",price:"24000",category:"mobiles"},
   //       {id:2,brand:"redmi",price:"30000",category:"mobiles"},
   //       {id:3,brand:"realme",price:"26000",category:"mobiles"},
@@ -37,7 +41,11 @@ function App() {
         
         )
       } */}
-      <Forms/>
+      {/* <Forms/> */}
+      {/* <Effect/> */}
+      {/* <button onClick={()=>setshow(!show)}>{show?"start count":"stop count" }</button>
+      {show && <Timer/>}  */}
+      <Fetch/>
 
     </div>
       

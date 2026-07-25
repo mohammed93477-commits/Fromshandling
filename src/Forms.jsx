@@ -9,8 +9,8 @@ const Forms = () => {
         console.log(name)
     }
 
-    const Handling2=()=>{
-        
+    const Handling2=(event)=>{
+        event.preventDefault();
         setuserName(name)
         
     }
